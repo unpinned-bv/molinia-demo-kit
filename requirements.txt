@@ -9,7 +9,7 @@ Jinja2==3.1.6
 pyarrow==25.0.1
 PyYAML==6.0.3
 requests==2.34.2
-snowflake-connector-python==4.7.4
+snowflake-connector-python==4.8.1
 # dbt-molinia is NOT listed: the kit needs a pre-release build with request
 # pacing, 429 retry and result-type coercion, which is not on PyPI yet. CLAUDE.md's
 # `adapter-ok` check tells you whether the installed adapter has both fixes.
